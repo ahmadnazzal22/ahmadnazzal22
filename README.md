@@ -1,84 +1,79 @@
-# Hi, I'm Ahmad Nazzal 👋
+ <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B4A,100:2563EB&height=180&section=header&text=Ahmad%20Mohammad%20Nazzal&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20AI%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
+</div>
 
-### Python Developer | AI Enthusiast | Full-Stack Developer
+<h2 align="center">👋 Hi, I'm Ahmad</h2>
 
-I'm passionate about Python, Artificial Intelligence, and building practical software solutions. I enjoy transforming ideas into real-world applications, developing intelligent systems, and solving real-world problems through technology.
+<p align="center">
+  Python Developer interested in Artificial Intelligence, LLMs, and Full-Stack Development.
+  <br/>
+  I enjoy building practical software, intelligent applications, and automation tools.
+</p>
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🐍 Working with Python and backend development.
-- 🤖 Exploring AI, LLMs, RAG, and intelligent agents.
-- 🌐 Building web and mobile applications.
-- ⚙️ Interested in automation, scalable systems, and software engineering.
-- 💡 Focused on turning ideas into useful real-world products.
-
-## 🛠️ Tech Stack
-
-**Languages:**  
-Python · JavaScript · TypeScript · Dart · SQL
-
-**AI & Machine Learning:**  
-LLMs · RAG · AI Agents · Ollama · Computer Vision
-
-**Backend:**  
-FastAPI · Flask · REST APIs · SQLAlchemy
-
-**Frontend & Mobile:**  
-React · Next.js · HTML · CSS · Flutter
-
-**Databases & Tools:**  
-PostgreSQL · MySQL · Git · GitHub · Docker · Figma · Playwright · Pytest
-
-## 🌟 Featured Projects
-
-### 🟢 SOFRA
-A food ordering and delivery platform designed to connect customers, restaurants, and couriers through an integrated digital experience.
-
-[View Project](https://github.com/ahmadnazzal22/SOFRA)
-
-### 🧾 CSCA ERP
-An accounting and enterprise resource planning system focused on business and financial management.
-
-### 🤖 NEXUS AI Agent
-An intelligent AI agent project.
-
-[View Project](https://github.com/ahmadnazzal22/nexus-ai-agent)
-
-### 📄 Document QA Agent
-An AI-powered document question-answering system.
-
-[View Project](https://github.com/ahmadnazzal22/document_qa_agent)
-
-### 📰 AI News Agent
-An AI-powered news research and summarization project.
-
-[View Project](https://github.com/ahmadnazzal22/ai-news-agent)
-
-### 🎥 YouTube Summarizer
-A tool for summarizing YouTube video content.
-
-[View Project](https://github.com/ahmadnazzal22/youtube-summarizer)
-
-### 👁️ PHANTOM EYE
-A computer vision project.
-
-[View Project](https://github.com/ahmadnazzal22/phantom-eye)
-
-### 🎨 AI Portfolio Generator
-An AI-powered portfolio generation project.
-
-[View Project](https://github.com/ahmadnazzal22/AI-Portfolio-Generator)
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmadnazzal22&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadnazzal22&layout=compact&theme=transparent&hide_border=true)
+- 🎓 Artificial Intelligence Engineering & Robotics Manufacturing student at Al-Balqa Applied University.
+- 🐍 Focused on Python development and AI-powered applications.
+- 🤖 Exploring LLMs, AI agents, and intelligent automation.
+- 🌐 Building full-stack projects with modern web technologies.
+- 📍 Amman, Jordan.
 
 ## 🤝 Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/ahmad-mohammad-nazzal-61316b406/) · [GitHub](https://github.com/ahmadnazzal22)
+<p align="center">
+  <a href="https://github.com/ahmadnazzal22">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahmad-mohammad-nazzal-61316b406/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ahmadriyadnazzal22@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,dart,sql,react,fastapi,flask,git,github,docker,postgres,vscode&perline=7" />
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmadnazzal22&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadnazzal22&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+</p>
+
+## 🚀 Projects
+
+### Featured Projects
+
+| Project | Description |
+|---|---|
+| [SOFRA](https://github.com/ahmadnazzal22/SOFRA) | AI-powered food ordering platform connecting customers with restaurants through an intelligent text and voice assistant. |
+| [AgentLab](https://github.com/ahmadnazzal22/AgentLab) | AI Agent Testing & Evaluation Platform for reliability, tool usage, security, and performance. |
+| [NEXUS AI Agent](https://github.com/ahmadnazzal22/nexus-ai-agent) | AI-powered multi-tool assistant built with Python. |
+| [SmartBiz AI](https://github.com/ahmadnazzal22/smartbiz-ai) | AI-powered business platform for WhatsApp sales, customer support, lead management, and appointment booking. |
+| [Document QA Agent](https://github.com/ahmadnazzal22/document_qa_agent) | Ask questions and retrieve answers from documents using AI. |
+| [PHANTOM-EYE](https://github.com/ahmadnazzal22/PHANTOM-EYE) | Python-based project. |
+| [Nova-AI](https://github.com/ahmadnazzal22/Nova-AI) | AI-focused project. |
+| [AI Portfolio Generator](https://github.com/ahmadnazzal22/AI-Portfolio-Generator) | AI portfolio generation project. |
+| [AI News Agent](https://github.com/ahmadnazzal22/ai-news-agent) | AI-powered technology news collection and summarization. |
+| [YouTube Summarizer](https://github.com/ahmadnazzal22/youtube-summarizer) | Generate AI summaries from YouTube videos. |
+
+### More Projects
+
+| Project | Description |
+|---|---|
+| [SmartFuel Jordan](https://github.com/ahmadnazzal22/smartfuel-jordan) | TypeScript-based project. |
+| [AI-Powered Architecture](https://github.com/ahmadnazzal22/AI-Powered-Architecture) | AI-focused architecture project. |
+| [PyJourney](https://github.com/ahmadnazzal22/PyJourney) | Python learning and development journey. |
+| [My Project](https://github.com/ahmadnazzal22/my-project) | Collection of Python projects, GUI applications, automation tools, and classic arcade games. |
 
 ---
 
-*Learn by building. Improve through experimenting. Grow through consistency.*
+<div align="center">
+  <p>Thanks for visiting my profile!</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B4A,100:2563EB&height=90&section=footer" width="100%" />
+</div>
