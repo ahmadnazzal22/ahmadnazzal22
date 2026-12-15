@@ -1,77 +1,93 @@
  <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B4A,100:2563EB&height=180&section=header&text=Hello%2C%20My%20Name%20Is%20Ahmad%20Nazzal&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20AI%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080D1A,45:10264A,100:2563EB&text=Hello,%20My%20Name%20Is%20Ahmad%20Nazzal&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20AI%20%26%20FULL-STACK%20DEVELOPER&descSize=14&descAlignY=60&animation=fadeIn" width="100%"/>
+
+<a href="https://github.com/ahmadnazzal22">
+<img src="https://img.shields.io/badge/GitHub-ahmadnazzal22-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/ahmad-mohammad-nazzal-61316b406/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:ahmadriyadnazzal22@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </div>
 
-<p align="center">
-  Python Developer interested in Artificial Intelligence, LLMs, and Full-Stack Development.
-  <br/>
-  I enjoy building practical software, intelligent applications, and automation tools.
-</p>
+---
 
-## 👨‍💻 About Me
+## `01` — About Me
 
-- 🎓 Artificial Intelligence Engineering & Robotics Manufacturing student at Al-Balqa Applied University.
-- 🐍 Focused on Python development and AI-powered applications.
-- 🤖 Exploring LLMs, AI agents, and intelligent automation.
-- 🌐 Building full-stack projects with modern web technologies.
+I'm a developer passionate about building useful software and exploring the possibilities of Artificial Intelligence.
+
+- 🎓 Artificial Intelligence Engineering & Robotics Manufacturing — Al-Balqa Applied University.
+- 🐍 Developing with Python and modern programming technologies.
+- 🤖 Exploring AI agents, LLMs, and intelligent automation.
+- 🌐 Building full-stack applications and practical digital products.
 - 📍 Amman, Jordan.
 
-## 🤝 Connect With Me
+## `02` — Technology & Tools
 
 <p align="center">
-  <a href="https://github.com/ahmadnazzal22">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/ahmad-mohammad-nazzal-61316b406/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:ahmadriyadnazzal22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<img src="https://skillicons.dev/icons?i=python,js,ts,dart,react,fastapi,flask,postgres,docker,git,github,vscode&theme=dark&perline=6"/>
 </p>
-
-## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,dart,sql,react,fastapi,flask,git,github,docker,postgres,vscode&perline=7" />
+<img src="https://img.shields.io/badge/AI-Artificial%20Intelligence-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLMs-Exploring-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Automation-Development-334155?style=flat-square"/>
 </p>
 
-## 📊 GitHub Statistics
+## `03` — GitHub Overview
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmadnazzal22&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadnazzal22&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
-</p>
+<div align="center">
 
-## 🚀 Projects
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=ahmadnazzal22&show_icons=true&hide_border=true&bg_color=080D1A&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github"/>
 
-### Featured Projects
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadnazzal22&layout=compact&hide_border=true&bg_color=080D1A&title_color=60A5FA&text_color=C9D1D9"/>
 
-| Project | Description |
-|---|---|
-| [SOFRA](https://github.com/ahmadnazzal22/SOFRA) | AI-powered food ordering platform connecting customers with restaurants through an intelligent text and voice assistant. |
-| [AgentLab](https://github.com/ahmadnazzal22/AgentLab) | AI Agent Testing & Evaluation Platform for reliability, tool usage, security, and performance. |
-| [NEXUS AI Agent](https://github.com/ahmadnazzal22/nexus-ai-agent) | AI-powered multi-tool assistant built with Python. |
-| [SmartBiz AI](https://github.com/ahmadnazzal22/smartbiz-ai) | AI-powered business platform for WhatsApp sales, customer support, lead management, and appointment booking. |
-| [Document QA Agent](https://github.com/ahmadnazzal22/document_qa_agent) | Ask questions and retrieve answers from documents using AI. |
-| [PHANTOM-EYE](https://github.com/ahmadnazzal22/PHANTOM-EYE) | Python-based project. |
-| [Nova-AI](https://github.com/ahmadnazzal22/Nova-AI) | AI-focused project. |
-| [AI Portfolio Generator](https://github.com/ahmadnazzal22/AI-Portfolio-Generator) | AI portfolio generation project. |
-| [AI News Agent](https://github.com/ahmadnazzal22/ai-news-agent) | AI-powered technology news collection and summarization. |
-| [YouTube Summarizer](https://github.com/ahmadnazzal22/youtube-summarizer) | Generate AI summaries from YouTube videos. |
+</div>
 
-### More Projects
+## `04` — Selected Projects
 
-| Project | Description |
-|---|---|
-| [SmartFuel Jordan](https://github.com/ahmadnazzal22/smartfuel-jordan) | TypeScript-based project. |
-| [AI-Powered Architecture](https://github.com/ahmadnazzal22/AI-Powered-Architecture) | AI-focused architecture project. |
-| [PyJourney](https://github.com/ahmadnazzal22/PyJourney) | Python learning and development journey. |
-| [My Project](https://github.com/ahmadnazzal22/my-project) | Collection of Python projects, GUI applications, automation tools, and classic arcade games. |
+<div align="center">
+
+| Project | Overview |
+|:---|:---|
+| **[SOFRA](https://github.com/ahmadnazzal22/SOFRA)** | AI-powered food ordering platform with a conversational assistant. |
+| **[AgentLab](https://github.com/ahmadnazzal22/AgentLab)** | AI agent testing and evaluation platform. |
+| **[NEXUS AI Agent](https://github.com/ahmadnazzal22/nexus-ai-agent)** | Python-based multi-tool AI assistant. |
+| **[SmartBiz AI](https://github.com/ahmadnazzal22/smartbiz-ai)** | AI-powered WhatsApp business and customer management platform. |
+| **[Document QA Agent](https://github.com/ahmadnazzal22/document_qa_agent)** | AI-powered document question answering. |
+| **[PHANTOM-EYE](https://github.com/ahmadnazzal22/PHANTOM-EYE)** | Explore the project repository. |
+| **[Nova-AI](https://github.com/ahmadnazzal22/Nova-AI)** | Explore the project repository. |
+| **[AI Portfolio Generator](https://github.com/ahmadnazzal22/AI-Portfolio-Generator)** | Explore the project repository. |
+| **[AI News Agent](https://github.com/ahmadnazzal22/ai-news-agent)** | AI-powered technology news collection and summaries. |
+| **[YouTube Summarizer](https://github.com/ahmadnazzal22/youtube-summarizer)** | AI-generated YouTube video summaries. |
+
+</div>
+
+## `05` — More Projects
+
+<div align="center">
+
+| Project | Repository |
+|:---|:---|
+| **SmartFuel Jordan** | [View Repository](https://github.com/ahmadnazzal22/smartfuel-jordan) |
+| **AI-Powered Architecture** | [View Repository](https://github.com/ahmadnazzal22/AI-Powered-Architecture) |
+| **PyJourney** | [View Repository](https://github.com/ahmadnazzal22/PyJourney) |
+| **My Project** | [View Repository](https://github.com/ahmadnazzal22/my-project) |
+
+</div>
 
 ---
 
 <div align="center">
-  <p>Thanks for visiting my profile!</p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B4A,100:2563EB&height=90&section=footer" width="100%" />
+
+### Thanks for visiting my GitHub profile!
+
+**Building • Learning • Innovating**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:080D1A,45:10264A,100:2563EB&section=footer" width="100%"/>
+
 </div>
