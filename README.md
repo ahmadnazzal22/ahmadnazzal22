@@ -1,8 +1,6 @@
  <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B4A,100:2563EB&height=180&section=header&text=Ahmad%20Mohammad%20Nazzal&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20AI%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B4A,100:2563EB&height=180&section=header&text=Hello%2C%20My%20Name%20Is%20Ahmad%20Nazzal&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20Developer%20%7C%20AI%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
 </div>
-
-<h2 align="center">👋 Hi, I'm Ahmad</h2>
 
 <p align="center">
   Python Developer interested in Artificial Intelligence, LLMs, and Full-Stack Development.
