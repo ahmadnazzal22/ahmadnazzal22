@@ -1,65 +1,84 @@
 # Hi, I'm Ahmad Nazzal 👋
 
-### Python Developer | Exploring Artificial Intelligence & Building Practical Projects
+### Python Developer | AI Enthusiast | Full-Stack Developer
 
-I'm passionate about Python, Artificial Intelligence, and software development. I enjoy turning ideas into practical applications and exploring how modern technologies can solve real-world problems.
+I'm passionate about Python, Artificial Intelligence, and building practical software solutions. I enjoy transforming ideas into real-world applications, developing intelligent systems, and solving real-world problems through technology.
 
-My journey focuses on building projects, experimenting with AI technologies, and continuously improving my development skills.
+## 🚀 About Me
 
-## 🚀 What I Do
+- 🐍 Working with Python and backend development.
+- 🤖 Exploring AI, LLMs, RAG, and intelligent agents.
+- 🌐 Building web and mobile applications.
+- ⚙️ Interested in automation, scalable systems, and software engineering.
+- 💡 Focused on turning ideas into useful real-world products.
 
-- Build Python applications and practical software solutions.
-- Explore AI Agents and Large Language Models (LLMs).
-- Develop projects involving Retrieval-Augmented Generation (RAG).
-- Experiment with Computer Vision and AI-powered automation.
-- Work with APIs, backend development, and modern web technologies.
+## 🛠️ Tech Stack
 
-## 🛠️ Technologies & Tools
+**Languages:**  
+Python · JavaScript · TypeScript · Dart · SQL
 
-**Programming:** Python, JavaScript, TypeScript
+**AI & Machine Learning:**  
+LLMs · RAG · AI Agents · Ollama · Computer Vision
 
-**AI & Machine Learning:** LLMs, RAG, AI Agents, Computer Vision
+**Backend:**  
+FastAPI · Flask · REST APIs · SQLAlchemy
 
-**Backend:** Flask, FastAPI, Streamlit
+**Frontend & Mobile:**  
+React · Next.js · HTML · CSS · Flutter
 
-**Frontend:** HTML, CSS, JavaScript, React
-
-**Tools:** Git, GitHub, VS Code
-
-*Technologies listed reflect areas I've explored through learning and projects, not necessarily professional-level proficiency.*
+**Databases & Tools:**  
+PostgreSQL · MySQL · Git · GitHub · Docker · Figma · Playwright · Pytest
 
 ## 🌟 Featured Projects
 
-Here are some projects I've been building and exploring:
+### 🟢 SOFRA
+A food ordering and delivery platform designed to connect customers, restaurants, and couriers through an integrated digital experience.
 
-- 🤖 [NEXUS AI Agent](https://github.com/ahmadnazzal22/nexus-ai-agent) — A multi-tool AI assistant.
-- 📄 [Document QA Agent](https://github.com/ahmadnazzal22/document_qa_agent) — Ask questions about documents using AI and semantic search.
-- 📰 [AI News Agent](https://github.com/ahmadnazzal22/ai-news-agent) — AI-powered news collection and summarization.
-- 🎥 [YouTube Summarizer](https://github.com/ahmadnazzal22/youtube-summarizer) — Generate summaries from YouTube videos.
-- 👁️ [PHANTOM EYE](https://github.com/ahmadnazzal22/phantom-eye) — An AI-powered computer vision project.
-- 🚀 [AI Portfolio Generator](https://github.com/ahmadnazzal22/AI-Portfolio-Generator) — Generate personal portfolio websites with AI.
+[View Project](https://github.com/ahmadnazzal22/SOFRA)
 
-## 🌱 Currently Learning
+### 🧾 CSCA ERP
+An accounting and enterprise resource planning system focused on business and financial management.
 
-- Advanced Python programming.
-- Generative AI and LLM applications.
-- AI Agent development.
-- RAG systems and semantic search.
-- Software engineering best practices.
+### 🤖 NEXUS AI Agent
+An intelligent AI agent project.
 
-## 💡 My Approach
+[View Project](https://github.com/ahmadnazzal22/nexus-ai-agent)
 
-**Learn by building. Improve through experimenting. Grow through consistency.**
+### 📄 Document QA Agent
+An AI-powered document question-answering system.
 
-I believe every project is an opportunity to learn something new, solve a problem, and become a better developer.
+[View Project](https://github.com/ahmadnazzal22/document_qa_agent)
 
-## 📫 Connect With Me
+### 📰 AI News Agent
+An AI-powered news research and summarization project.
 
-- GitHub: [@ahmadnazzal22](https://github.com/ahmadnazzal22)
-- LinkedIn: [Ahmad Nazzal](https://www.linkedin.com/in/ahmad-mohammad-nazzal-61316b406/)
+[View Project](https://github.com/ahmadnazzal22/ai-news-agent)
+
+### 🎥 YouTube Summarizer
+A tool for summarizing YouTube video content.
+
+[View Project](https://github.com/ahmadnazzal22/youtube-summarizer)
+
+### 👁️ PHANTOM EYE
+A computer vision project.
+
+[View Project](https://github.com/ahmadnazzal22/phantom-eye)
+
+### 🎨 AI Portfolio Generator
+An AI-powered portfolio generation project.
+
+[View Project](https://github.com/ahmadnazzal22/AI-Portfolio-Generator)
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmadnazzal22&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadnazzal22&layout=compact&theme=transparent&hide_border=true)
+
+## 🤝 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/ahmad-mohammad-nazzal-61316b406/) · [GitHub](https://github.com/ahmadnazzal22)
 
 ---
 
-⭐ Thanks for visiting my profile!
-
-**Building today. Learning every day. 🚀**
+*Learn by building. Improve through experimenting. Grow through consistency.*
